@@ -1,0 +1,12 @@
+.vs/
+*.exe
+*.o
+*.obj
+*.user
+*.vcxproj.user
+*.suo
+*.ncb
+*.opensdf
+*.sdf
+*.VC.db
+.vscode/

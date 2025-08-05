@@ -1,0 +1,22 @@
+﻿  main.cpp
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(9,10): warning C4305: 'argument': truncation from 'double' to 'T'
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(9,10): warning C4305:         with
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(9,10): warning C4305:         [
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(9,10): warning C4305:             T=float
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(9,10): warning C4305:         ]
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(10,10): warning C4305: 'argument': truncation from 'double' to 'T'
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(10,10): warning C4305:         with
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(10,10): warning C4305:         [
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(10,10): warning C4305:             T=float
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(10,10): warning C4305:         ]
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(11,10): warning C4305: 'argument': truncation from 'double' to 'T'
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(11,10): warning C4305:         with
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(11,10): warning C4305:         [
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(11,10): warning C4305:             T=float
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(11,10): warning C4305:         ]
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(13,18): warning C4305: 'argument': truncation from 'double' to 'T'
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(13,18): warning C4305:         with
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(13,18): warning C4305:         [
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(13,18): warning C4305:             T=float
+C:\Users\hetto\source\repos\ArraysCPlusPlus\ArraysCPlusPlus\main.cpp(13,18): warning C4305:         ]
+  ArraysCPlusPlus.vcxproj -> C:\Users\hetto\source\repos\ArraysCPlusPlus\x64\Debug\ArraysCPlusPlus.exe
